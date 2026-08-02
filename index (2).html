@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pratik Sunar | Portfolio</title>
+
+  <!-- Google Font: Poppins (falls back to Arial/sans-serif if offline) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Our own stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ======================= HEADER / NAVIGATION ======================= -->
+  <header class="site-header">
+    <nav class="navbar">
+      <a href="#home" class="logo">Pratik<span class="logo-dot">.</span></a>
+
+      <!-- Nav links (hidden on mobile until the menu button is tapped) -->
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#cv">CV</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <!-- Simple hamburger button for small screens -->
+      <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </nav>
+  </header>
+
+  <!-- ======================= HOME SECTION ======================= -->
+  <section id="home" class="section home-section">
+    <div class="container home-content">
+      <p class="wave">👋 Hey there, I'm</p>
+      <h1 class="home-title">PRATIK SUNAR</h1>
+      <h2 class="home-subtitle">Aspiring Web Developer</h2>
+      <p class="home-text">
+        I'm a student and beginner developer who loves turning simple ideas into
+        friendly, easy-to-use websites. I'm still learning every day, and I enjoy
+        the process of building small projects, making mistakes, and slowly
+        getting better at HTML, CSS, and JavaScript.
+      </p>
+      <div class="home-buttons">
+        <a href="#projects" class="btn btn-primary">View My Projects</a>
+        <a href="#contact" class="btn btn-outline">Get In Touch</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= SKILLS SECTION ======================= -->
+  <section id="skills" class="section skills-section">
+    <div class="container">
+      <h2 class="section-title">Skills</h2>
+      <p class="section-subtitle">A few things I'm comfortable with (and still improving on)</p>
+
+      <div class="skills-grid">
+
+        <div class="skill-card">
+          <div class="skill-icon">🧱</div>
+          <h3>HTML</h3>
+          <p>I can structure web pages using clean, semantic HTML tags.</p>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon">🎨</div>
+          <h3>CSS</h3>
+          <p>I enjoy styling pages with colors, spacing, and layouts that feel nice to look at.</p>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon">⚡</div>
+          <h3>Basic JavaScript</h3>
+          <p>I know the basics of JavaScript, like buttons, simple logic, and DOM changes.</p>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon">📱</div>
+          <h3>Responsive Design</h3>
+          <p>I make sure my pages look good on phones, tablets, and desktops alike.</p>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon">🧩</div>
+          <h3>Problem Solving</h3>
+          <p>I like breaking big problems into small steps and figuring things out patiently.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= PROJECTS SECTION ======================= -->
+  <section id="projects" class="section projects-section">
+    <div class="container">
+      <h2 class="section-title">Projects</h2>
+      <p class="section-subtitle">Small projects I've built while learning</p>
+
+      <div class="projects-grid">
+
+        <div class="project-card">
+          <div class="project-thumb">🗂️</div>
+          <h3>Simple To-Do List</h3>
+          <p>A beginner-friendly to-do list app where you can add and remove tasks using basic JavaScript.</p>
+          <a href="#" class="btn btn-small">View Project</a>
+        </div>
+
+        <div class="project-card">
+          <div class="project-thumb">🌦️</div>
+          <h3>Weather Info Page</h3>
+          <p>A simple static page that displays weather-style information using cards and clean layout.</p>
+          <a href="#" class="btn btn-small">View Project</a>
+        </div>
+
+        <div class="project-card">
+          <div class="project-thumb">📇</div>
+          <h3>Personal Landing Page</h3>
+          <p>A one-page website design practice project focused on layout, spacing, and responsiveness.</p>
+          <a href="#" class="btn btn-small">View Project</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= CV / RESUME SECTION ======================= -->
+  <section id="cv" class="section cv-section">
+    <div class="container cv-content">
+      <h2 class="section-title">My CV</h2>
+      <p class="section-subtitle">Want the short version of my journey so far? Grab a copy below.</p>
+
+      <div class="cv-card">
+        <div class="cv-icon">📄</div>
+        <div class="cv-text">
+          <h3>Pratik Sunar — CV</h3>
+          <p>A quick overview of my education, skills, and beginner projects.</p>
+        </div>
+        <!-- The "download" attribute tells the browser to download the file
+             instead of opening it, and sets the saved file name. -->
+        <a href="assets/pratik-sunar-cv.pdf" download class="btn btn-primary">Download CV</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= CONTACT SECTION ======================= -->
+  <section id="contact" class="section contact-section">
+    <div class="container contact-content">
+      <h2 class="section-title">Contact</h2>
+      <p class="section-subtitle">Have a question or just want to say hi? Reach out!</p>
+
+      <div class="contact-info">
+        <p>📧 <strong>Email:</strong> pratik.sunar@example.com</p>
+        <p>📞 <strong>Phone:</strong> +977-98XXXXXXXX</p>
+      </div>
+
+      <form class="contact-form" id="contactForm">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" placeholder="Your name" required />
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="you@example.com" required />
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+
+        <button type="submit" class="btn btn-primary form-btn">Send Message</button>
+        <p class="form-status" id="formStatus"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- ======================= FOOTER ======================= -->
+  <footer class="site-footer">
+    <p>Made with 🤎 by Pratik Sunar &copy; <span id="year"></span></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
